@@ -26,7 +26,9 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/p/Deb3QOLx-ME/) · [V
   <img src="images/v2.webp" alt="Mravka V2 real boards" width="41%" />
 </p>
 
-### V3 — Unresolved input protection and control issues
+### V3 — Work in progress
+
+Unresolved input protection and control issues.
 
 [KiCad project](v3/TX2_2.4G.kicad_pro) · [Schematic](v3/TX2_2.4G.kicad_sch) · [Board](v3/TX2_2.4G.kicad_pcb)
 
