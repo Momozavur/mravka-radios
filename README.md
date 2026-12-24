@@ -13,8 +13,8 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/p/Deb3QOLx-ME/) · [V
 [KiCad project](v1/TX2_2.4G.kicad_pro) · [Schematic](v1/TX2_2.4G.kicad_sch) · [Board](v1/TX2_2.4G.kicad_pcb)
 
 <p align="left">
-  <img src="v1/render-layout.webp" alt="Mravka V1 render" height="300" />
-  <img src="images/v1.webp" alt="Mravka V1 real board" height="300" />
+  <img src="v1/render-layout.webp" alt="Mravka V1 render" width="46.5%" />
+  <img src="images/v1.webp" alt="Mravka V1 real board" width="49.5%" />
 </p>
 
 ### V2 — Working revision
@@ -22,8 +22,8 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/p/Deb3QOLx-ME/) · [V
 [KiCad project](v2/TX2_2.4G.kicad_pro) · [Schematic](v2/TX2_2.4G.kicad_sch) · [Board](v2/TX2_2.4G.kicad_pcb) · [Enclosure](v2/cad/enclosure.step)
 
 <p align="left">
-  <img src="v2/render-layout.webp" alt="Mravka V2 render" height="300" />
-  <img src="images/v2.webp" alt="Mravka V2 real boards" height="300" />
+  <img src="v2/render-layout.webp" alt="Mravka V2 render" width="55%" />
+  <img src="images/v2.webp" alt="Mravka V2 real boards" width="41%" />
 </p>
 
 ### V3 — Unresolved input protection and control issues
@@ -31,8 +31,8 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/p/Deb3QOLx-ME/) · [V
 [KiCad project](v3/TX2_2.4G.kicad_pro) · [Schematic](v3/TX2_2.4G.kicad_sch) · [Board](v3/TX2_2.4G.kicad_pcb)
 
 <p align="left">
-  <img src="v3/render-layout.webp" alt="Mravka V3 render" height="300" />
-  <img src="images/v3-build.webp" alt="Mravka V3 real board" height="300" />
+  <img src="v3/render-layout.webp" alt="Mravka V3 render" width="48%" />
+  <img src="images/v3-build.webp" alt="Mravka V3 real board" width="48%" />
 </p>
 
 ## Credits
