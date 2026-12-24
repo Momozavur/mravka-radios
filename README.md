@@ -1,7 +1,5 @@
 # Mravka – 2.4 GHz radios
 
-*2026*
-
 <img src="images/enclosures.webp" alt="Assembled Mravka radios" width="520" />
 
 Mravka is a long-range, low-latency mesh radio network with power switches, using an ESP32 MCU and a 2.4 GHz LoRa transceiver (E28-2G4M27S). Tested range: 1 km through city buildings.
@@ -48,3 +46,7 @@ PCBWay sponsored Mravka V3.
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+---
+
+*2026*
