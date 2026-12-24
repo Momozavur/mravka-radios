@@ -46,7 +46,3 @@ PCBWay sponsored Mravka V3.
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-
----
-
-*2026*
