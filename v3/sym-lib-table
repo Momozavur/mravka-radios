@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "BTS5016-2EKA") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty/BTS5016-2EKA/BTS5016-2EKA.kicad_sym") (options "") (descr ""))
+	(lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/OPL_Kicad_Library/Seeed Studio XIAO Series Library/Seeed_Studio_XIAO_Series.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-08-15_20-08-20") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty/TPS2121RUXR/2026-08-15_20-08-20.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-08-15_20-42-13") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty/TPS7A7002DDAR/2026-08-15_20-42-13.kicad_sym") (options "") (descr ""))
+)
